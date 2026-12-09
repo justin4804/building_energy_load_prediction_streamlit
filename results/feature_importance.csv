@@ -1,0 +1,238 @@
+Target,Model,Feature,Permutation_Importance
+Heating_Load,DecisionTree,Relative_Compactness,12.775500574635055
+Heating_Load,DecisionTree,Surface_Area,1.6486649452580056
+Heating_Load,DecisionTree,Wall_Area,1.3481070431366295
+Heating_Load,DecisionTree,Roof_Area,0.3635867332432727
+Heating_Load,DecisionTree,Overall_Height,0.0
+Heating_Load,DecisionTree,Glazing_Area,3.512554817251538
+Heating_Load,DecisionTree,Glazing_Dist,0.895233600276791
+Heating_Load,Bagging,Relative_Compactness,6.031992910924632
+Heating_Load,Bagging,Surface_Area,2.7249357626271253
+Heating_Load,Bagging,Wall_Area,1.6166325972561255
+Heating_Load,Bagging,Roof_Area,0.849575777262112
+Heating_Load,Bagging,Overall_Height,2.416263472943102
+Heating_Load,Bagging,Glazing_Area,3.371905919135492
+Heating_Load,Bagging,Glazing_Dist,0.5879903397660523
+Heating_Load,RandomForest,Relative_Compactness,5.216929544802412
+Heating_Load,RandomForest,Surface_Area,3.193186657044043
+Heating_Load,RandomForest,Wall_Area,1.5448320589388933
+Heating_Load,RandomForest,Roof_Area,1.7047364313605482
+Heating_Load,RandomForest,Overall_Height,1.838113894352604
+Heating_Load,RandomForest,Glazing_Area,3.345844636152804
+Heating_Load,RandomForest,Glazing_Dist,0.5834342421210936
+Heating_Load,GradientBoosting,Relative_Compactness,3.364525637954796
+Heating_Load,GradientBoosting,Surface_Area,1.6222721092572494
+Heating_Load,GradientBoosting,Wall_Area,1.4415680658539538
+Heating_Load,GradientBoosting,Roof_Area,2.133518677704656
+Heating_Load,GradientBoosting,Overall_Height,5.45741104054171
+Heating_Load,GradientBoosting,Orientation,0.1255005992860136
+Heating_Load,GradientBoosting,Glazing_Area,3.4536866116037905
+Heating_Load,GradientBoosting,Glazing_Dist,0.7002756663050419
+Heating_Load,HistGradientBoosting,Relative_Compactness,13.405347163509871
+Heating_Load,HistGradientBoosting,Surface_Area,0.9774607490877708
+Heating_Load,HistGradientBoosting,Wall_Area,0.5122806191559444
+Heating_Load,HistGradientBoosting,Roof_Area,0.0471172781980871
+Heating_Load,HistGradientBoosting,Overall_Height,0.0
+Heating_Load,HistGradientBoosting,Orientation,0.1553079937724672
+Heating_Load,HistGradientBoosting,Glazing_Area,3.877059095977212
+Heating_Load,HistGradientBoosting,Glazing_Dist,0.2917813299158831
+Cooling_Load,DecisionTree,Relative_Compactness,13.218598174378936
+Cooling_Load,DecisionTree,Surface_Area,3.425900938925291
+Cooling_Load,DecisionTree,Wall_Area,0.386141357884222
+Cooling_Load,DecisionTree,Roof_Area,0.4611112650442171
+Cooling_Load,DecisionTree,Overall_Height,0.0
+Cooling_Load,DecisionTree,Orientation,0.0254139179657799
+Cooling_Load,DecisionTree,Glazing_Area,1.5876936309400398
+Cooling_Load,DecisionTree,Glazing_Dist,0.0499300793169609
+Cooling_Load,Bagging,Relative_Compactness,2.2093757253768387
+Cooling_Load,Bagging,Surface_Area,0.7199711887970839
+Cooling_Load,Bagging,Wall_Area,0.8748486846068153
+Cooling_Load,Bagging,Roof_Area,0.7121313406838349
+Cooling_Load,Bagging,Overall_Height,4.115474564392979
+Cooling_Load,Bagging,Orientation,0.2344813725664721
+Cooling_Load,Bagging,Glazing_Area,1.2692157969749558
+Cooling_Load,Bagging,Glazing_Dist,0.2609658390434695
+Cooling_Load,RandomForest,Relative_Compactness,1.8505157128331249
+Cooling_Load,RandomForest,Surface_Area,1.9227672094011712
+Cooling_Load,RandomForest,Wall_Area,1.3769525333441883
+Cooling_Load,RandomForest,Roof_Area,1.8676565409852253
+Cooling_Load,RandomForest,Overall_Height,1.944690975816303
+Cooling_Load,RandomForest,Orientation,0.4189183702103014
+Cooling_Load,RandomForest,Glazing_Area,1.2776799483995576
+Cooling_Load,RandomForest,Glazing_Dist,0.601525184473156
+Cooling_Load,GradientBoosting,Relative_Compactness,2.0438281569208923
+Cooling_Load,GradientBoosting,Surface_Area,3.81573577283784
+Cooling_Load,GradientBoosting,Wall_Area,1.562977759797305
+Cooling_Load,GradientBoosting,Roof_Area,0.9578480071757532
+Cooling_Load,GradientBoosting,Overall_Height,3.5112386747755893
+Cooling_Load,GradientBoosting,Orientation,1.3425373078584435
+Cooling_Load,GradientBoosting,Glazing_Area,2.1399564615618574
+Cooling_Load,GradientBoosting,Glazing_Dist,1.4391092862901471
+Cooling_Load,HistGradientBoosting,Relative_Compactness,11.973818563455668
+Cooling_Load,HistGradientBoosting,Surface_Area,0.3879483071223875
+Cooling_Load,HistGradientBoosting,Wall_Area,0.4034985861422829
+Cooling_Load,HistGradientBoosting,Roof_Area,0.0383455499655519
+Cooling_Load,HistGradientBoosting,Overall_Height,0.0
+Cooling_Load,HistGradientBoosting,Orientation,1.2087374777672937
+Cooling_Load,HistGradientBoosting,Glazing_Area,2.2658682000565618
+Cooling_Load,HistGradientBoosting,Glazing_Dist,1.2915944570904032
+Cooling_Load,SVR-RBF,Relative_Compactness,30.002326506469664
+Cooling_Load,SVR-RBF,Surface_Area,12.403492334613283
+Cooling_Load,SVR-RBF,Wall_Area,14.429561298869011
+Cooling_Load,SVR-RBF,Roof_Area,8.217886868361079
+Cooling_Load,SVR-RBF,Overall_Height,9.119343988291291
+Cooling_Load,SVR-RBF,Orientation,0.7909890735497086
+Cooling_Load,SVR-RBF,Glazing_Area,1.742552019833371
+Cooling_Load,SVR-RBF,Glazing_Dist,0.8253272103556953
+Cooling_Load,Poly3-Lasso,Relative_Compactness,107.92057651445799
+Cooling_Load,Poly3-Lasso,Surface_Area,56.45420376285459
+Cooling_Load,Poly3-Lasso,Wall_Area,30.84276360153406
+Cooling_Load,Poly3-Lasso,Roof_Area,19.724813340016613
+Cooling_Load,Poly3-Lasso,Overall_Height,84.21799672904692
+Cooling_Load,Poly3-Lasso,Orientation,0.2292518086281389
+Cooling_Load,Poly3-Lasso,Glazing_Area,1.9863036794570368
+Cooling_Load,Poly3-Lasso,Glazing_Dist,0.2151963870689738
+Cooling_Load,Poly3-Ridge,Relative_Compactness,130.81877251470772
+Cooling_Load,Poly3-Ridge,Surface_Area,75.10664515686277
+Cooling_Load,Poly3-Ridge,Wall_Area,23.469602416806826
+Cooling_Load,Poly3-Ridge,Roof_Area,31.309765399815635
+Cooling_Load,Poly3-Ridge,Overall_Height,86.07063568505745
+Cooling_Load,Poly3-Ridge,Orientation,0.22348020806692864
+Cooling_Load,Poly3-Ridge,Glazing_Area,2.0170177037061294
+Cooling_Load,Poly3-Ridge,Glazing_Dist,0.21254214694817095
+Cooling_Load,Poly2-Ridge,Relative_Compactness,7487.546587016517
+Cooling_Load,Poly2-Ridge,Surface_Area,1139.8213611427395
+Cooling_Load,Poly2-Ridge,Wall_Area,693.2185104470335
+Cooling_Load,Poly2-Ridge,Roof_Area,3734.193301791348
+Cooling_Load,Poly2-Ridge,Overall_Height,6080.16664861248
+Cooling_Load,Poly2-Ridge,Orientation,0.036620645555508105
+Cooling_Load,Poly2-Ridge,Glazing_Area,1.658923273654912
+Cooling_Load,Poly2-Ridge,Glazing_Dist,0.041013602027649
+Cooling_Load,KNN,Relative_Compactness,0.3702546334387956
+Cooling_Load,KNN,Surface_Area,0.36046510435349277
+Cooling_Load,KNN,Wall_Area,1.8466111970081414
+Cooling_Load,KNN,Roof_Area,0.06524897120618584
+Cooling_Load,KNN,Overall_Height,0.042376981534541946
+Cooling_Load,KNN,Orientation,0.6847426355238837
+Cooling_Load,KNN,Glazing_Area,1.517882927949832
+Cooling_Load,KNN,Glazing_Dist,0.8693305584048306
+Cooling_Load,Poly2-Lasso,Relative_Compactness,120.50573839710863
+Cooling_Load,Poly2-Lasso,Surface_Area,90.02529357677433
+Cooling_Load,Poly2-Lasso,Wall_Area,38.78798226975689
+Cooling_Load,Poly2-Lasso,Roof_Area,261.2057420801161
+Cooling_Load,Poly2-Lasso,Overall_Height,326.25329241341075
+Cooling_Load,Poly2-Lasso,Orientation,0.02646185763682189
+Cooling_Load,Poly2-Lasso,Glazing_Area,1.5465704340830235
+Cooling_Load,Poly2-Lasso,Glazing_Dist,0.031831432878838675
+Heating_Load,Poly3-Ridge,Relative_Compactness,104.62826751902189
+Heating_Load,Poly3-Ridge,Surface_Area,53.25300525744305
+Heating_Load,Poly3-Ridge,Wall_Area,22.00494820775666
+Heating_Load,Poly3-Ridge,Roof_Area,32.70941070615858
+Heating_Load,Poly3-Ridge,Overall_Height,87.68905005718042
+Heating_Load,Poly3-Ridge,Orientation,0.0207222899822942
+Heating_Load,Poly3-Ridge,Glazing_Area,3.7505404004684055
+Heating_Load,Poly3-Ridge,Glazing_Dist,0.10684724257941701
+Heating_Load,Poly3-Lasso,Relative_Compactness,74.1023762914131
+Heating_Load,Poly3-Lasso,Surface_Area,40.56210190742967
+Heating_Load,Poly3-Lasso,Wall_Area,37.179648955204385
+Heating_Load,Poly3-Lasso,Roof_Area,11.421092195465915
+Heating_Load,Poly3-Lasso,Overall_Height,74.82707910619328
+Heating_Load,Poly3-Lasso,Orientation,0.02103645376915774
+Heating_Load,Poly3-Lasso,Glazing_Area,3.7000030471377583
+Heating_Load,Poly3-Lasso,Glazing_Dist,0.09268822704804697
+Heating_Load,SVR-RBF,Relative_Compactness,29.750970792086935
+Heating_Load,SVR-RBF,Surface_Area,12.863046547408755
+Heating_Load,SVR-RBF,Wall_Area,14.97207636629072
+Heating_Load,SVR-RBF,Roof_Area,8.812754936609814
+Heating_Load,SVR-RBF,Overall_Height,10.270377138101994
+Heating_Load,SVR-RBF,Orientation,0.10377159659427539
+Heating_Load,SVR-RBF,Glazing_Area,3.549818591442337
+Heating_Load,SVR-RBF,Glazing_Dist,0.4788429714120082
+Heating_Load,Poly2-Ridge,Relative_Compactness,5315.0563181700545
+Heating_Load,Poly2-Ridge,Surface_Area,781.0441600168568
+Heating_Load,Poly2-Ridge,Wall_Area,496.74706593650956
+Heating_Load,Poly2-Ridge,Roof_Area,2656.062932994604
+Heating_Load,Poly2-Ridge,Overall_Height,4308.2614960281535
+Heating_Load,Poly2-Ridge,Orientation,-0.001108294327490241
+Heating_Load,Poly2-Ridge,Glazing_Area,3.1637380168360765
+Heating_Load,Poly2-Ridge,Glazing_Dist,0.35043602873465685
+Heating_Load,Poly2-Lasso,Relative_Compactness,136.33553809864978
+Heating_Load,Poly2-Lasso,Surface_Area,116.1354910317518
+Heating_Load,Poly2-Lasso,Wall_Area,28.279269409928986
+Heating_Load,Poly2-Lasso,Roof_Area,157.64122932463107
+Heating_Load,Poly2-Lasso,Overall_Height,257.35085824052766
+Heating_Load,Poly2-Lasso,Orientation,-0.00036252266920343187
+Heating_Load,Poly2-Lasso,Glazing_Area,2.9567646263872946
+Heating_Load,Poly2-Lasso,Glazing_Dist,0.26960556773954275
+Heating_Load,KNN,Relative_Compactness,1.4658255569316887
+Heating_Load,KNN,Surface_Area,1.3356748200915698
+Heating_Load,KNN,Wall_Area,3.403722967778496
+Heating_Load,KNN,Roof_Area,0.37947908460511826
+Heating_Load,KNN,Overall_Height,0.053254996039261884
+Heating_Load,KNN,Orientation,-0.12716007163720297
+Heating_Load,KNN,Glazing_Area,3.1201329494813046
+Heating_Load,KNN,Glazing_Dist,0.8881481901311915
+Heating_Load,OLS Linear Regression,Relative_Compactness,6.7941593437265455
+Heating_Load,OLS Linear Regression,Surface_Area,5.006573294439704
+Heating_Load,OLS Linear Regression,Wall_Area,0.7956803259550376
+Heating_Load,OLS Linear Regression,Roof_Area,1.333385582821758
+Heating_Load,OLS Linear Regression,Overall_Height,7.530497367605942
+Heating_Load,OLS Linear Regression,Orientation,-0.00031876726975135956
+Heating_Load,OLS Linear Regression,Glazing_Area,1.6610690790483154
+Heating_Load,OLS Linear Regression,Glazing_Dist,0.028770797697304794
+Heating_Load,Ridge Regression,Relative_Compactness,5.262781438876997
+Heating_Load,Ridge Regression,Surface_Area,1.986446390207677
+Heating_Load,Ridge Regression,Wall_Area,0.31405463631739017
+Heating_Load,Ridge Regression,Roof_Area,2.5388062612629425
+Heating_Load,Ridge Regression,Overall_Height,7.880255508944608
+Heating_Load,Ridge Regression,Orientation,-0.00032709733099295
+Heating_Load,Ridge Regression,Glazing_Area,1.647797567858293
+Heating_Load,Ridge Regression,Glazing_Dist,0.028423659754967575
+Heating_Load,Lasso Regression,Relative_Compactness,4.188870727049202
+Heating_Load,Lasso Regression,Surface_Area,0.0
+Heating_Load,Lasso Regression,Wall_Area,0.0
+Heating_Load,Lasso Regression,Roof_Area,4.672007255613869
+Heating_Load,Lasso Regression,Overall_Height,8.4158066731107
+Heating_Load,Lasso Regression,Orientation,-0.00014061619165984436
+Heating_Load,Lasso Regression,Glazing_Area,1.641141824096738
+Heating_Load,Lasso Regression,Glazing_Dist,0.02715413516678975
+Heating_Load,Bayesian Ridge,Relative_Compactness,5.944293934471827
+Heating_Load,Bayesian Ridge,Surface_Area,2.3706067093238343
+Heating_Load,Bayesian Ridge,Wall_Area,0.2594143693626541
+Heating_Load,Bayesian Ridge,Roof_Area,2.886014953691732
+Heating_Load,Bayesian Ridge,Overall_Height,7.7434876699242885
+Heating_Load,Bayesian Ridge,Orientation,-0.00031478984315425805
+Heating_Load,Bayesian Ridge,Glazing_Area,1.6542236530766374
+Heating_Load,Bayesian Ridge,Glazing_Dist,0.028552054494908306
+Cooling_Load,OLS Linear Regression,Relative_Compactness,8.049876163273403
+Cooling_Load,OLS Linear Regression,Surface_Area,5.9685888620115115
+Cooling_Load,OLS Linear Regression,Wall_Area,0.38073458715294434
+Cooling_Load,OLS Linear Regression,Roof_Area,1.2295871696931944
+Cooling_Load,OLS Linear Regression,Overall_Height,7.302900590639203
+Cooling_Load,OLS Linear Regression,Orientation,0.00857599699605068
+Cooling_Load,OLS Linear Regression,Glazing_Area,0.9942039101157518
+Cooling_Load,OLS Linear Regression,Glazing_Dist,0.0024919770415491537
+Cooling_Load,Ridge Regression,Relative_Compactness,6.226706510868356
+Cooling_Load,Ridge Regression,Surface_Area,2.3647306322838775
+Cooling_Load,Ridge Regression,Wall_Area,0.044032234443085475
+Cooling_Load,Ridge Regression,Roof_Area,2.5768116199153304
+Cooling_Load,Ridge Regression,Overall_Height,7.753390849731239
+Cooling_Load,Ridge Regression,Orientation,0.008602373513836496
+Cooling_Load,Ridge Regression,Glazing_Area,0.9838241542546472
+Cooling_Load,Ridge Regression,Glazing_Dist,0.002486198727912588
+Cooling_Load,Lasso Regression,Relative_Compactness,5.378426723776973
+Cooling_Load,Lasso Regression,Surface_Area,0.9198276342259563
+Cooling_Load,Lasso Regression,Wall_Area,0.0
+Cooling_Load,Lasso Regression,Roof_Area,3.123771211833528
+Cooling_Load,Lasso Regression,Overall_Height,8.198843931632542
+Cooling_Load,Lasso Regression,Orientation,0.0073408921470931995
+Cooling_Load,Lasso Regression,Glazing_Area,0.9791518015551126
+Cooling_Load,Lasso Regression,Glazing_Dist,0.0020587679407854625
+Cooling_Load,Bayesian Ridge,Relative_Compactness,6.913418899121546
+Cooling_Load,Bayesian Ridge,Surface_Area,2.762596593673436
+Cooling_Load,Bayesian Ridge,Wall_Area,0.024837391669639355
+Cooling_Load,Bayesian Ridge,Roof_Area,2.927355656254279
+Cooling_Load,Bayesian Ridge,Overall_Height,7.60354235962347
+Cooling_Load,Bayesian Ridge,Orientation,0.00860155040997781
+Cooling_Load,Bayesian Ridge,Glazing_Area,0.9881993487967193
+Cooling_Load,Bayesian Ridge,Glazing_Dist,0.0024852133379651125
